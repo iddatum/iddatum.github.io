@@ -3,7 +3,7 @@ layout: post
 title: Evaluating the Household Economic Impact of Solar Panel Installation
 subtitle: A quest onto the inquiry of installing a residential solar panel system.
 cover-img: /assets/img/path.jpg
-thumbnail-img: /assets/img/thumb.png
+thumbnail-img: /assets/img/solarpanel.png
 share-img: /assets/img/path.jpg
 tags: [document]
 author: Ingrid Diaz
