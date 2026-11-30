@@ -9,7 +9,7 @@ tags: [document]
 author: Ingrid Diaz
 ---
 
-Wondering if you need a solar panel system in your home, take this paper as a template of to-do lists and items to consider.
+If you are curious about adding solar panels, understand more about bills, and finding out how to evaluate this kind of investment for your home.
 
 ## Part 1
 
