@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Evaluating the Household Economic Impact of Solar Panel Installation
-subtitle: A quest onto the inquiry of installing a solar panel system in my own home.
+subtitle: A quest onto the inquiry of installing a residential solar panel system.
 cover-img: /assets/img/path.jpg
 thumbnail-img: /assets/img/thumb.png
 share-img: /assets/img/path.jpg
